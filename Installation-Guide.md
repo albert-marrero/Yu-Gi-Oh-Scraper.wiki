@@ -8,7 +8,7 @@ To install Scrapy using PyPI, run:
 pip install yugioh-scraper
 ````
 
-I strongly recommend installing Yu-Gi-Oh! Scraper in [a dedicated virtual environment](Yu-Gi-Oh! Scraper) to avoid conflicting with your system packages.
+I strongly recommend installing Yu-Gi-Oh! Scraper in [a dedicated virtual environment](https://github.com/albert-marrero/Yu-Gi-Oh-Scraper/wiki/Installation-Guide#using-a-virtual-environment) to avoid conflicting with your system packages.
 
 ## Using a Virtual Environment
 

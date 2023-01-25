@@ -1,5 +1,3 @@
-# Yu-Gi-Oh! Scraper Documentation
-
 Yu-Gi-Oh! Scraper is a project that crawls websites and APIs and extracts Yu-Gi-Oh! related data from their pages.
 
 ## Getting Help

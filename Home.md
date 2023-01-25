@@ -3,7 +3,7 @@ Yu-Gi-Oh! Scraper is a project that crawls websites and APIs and extracts Yu-Gi-
 ## Getting Help
 
 Need help? We want to help!
-* Report bugs with Scrapy in our [issue tracker](https://github.com/albert-marrero/Yu-Gi-Oh-Scraper/issues).
+* Report bugs with Yu-Gi-Oh! Scraper in our [issue tracker](https://github.com/albert-marrero/Yu-Gi-Oh-Scraper/issues).
 
 ## Basic Concepts
 

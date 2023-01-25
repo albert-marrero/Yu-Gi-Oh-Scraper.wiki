@@ -9,5 +9,5 @@ Need help? We want to help!
 
 ## Basic Concepts
 
-[Installation Guide](https://github.com/albert-marrero/Yu-Gi-Oh-Scraper/wiki/Installation-Guide)
-   s
+[Installation Guide](https://github.com/albert-marrero/Yu-Gi-Oh-Scraper/wiki/Installation-Guide) - 
+Get Yu-Gi-Oh! Scraper installed on your computer.

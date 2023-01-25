@@ -1,5 +1,3 @@
-# Installation Guide
-
 ## Installing Yu-Gi-Oh! Scraper
 
 To install Scrapy using PyPI, run:
